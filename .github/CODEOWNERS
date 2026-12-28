@@ -1,0 +1,12 @@
+# Default owners for everything in the repository
+* @syndrixoff
+
+# Core font engine, OpenType & compilers
+/src/ttf_compiler* @syndrixoff
+/src/tt_interp.rs @syndrixoff
+/src/color_paint.rs @syndrixoff
+/src/color_fonts.rs @syndrixoff
+
+# Min SDK Studio UI & in-app documentation
+/src/studio_ui/ @syndrixoff
+/docs/ @syndrixoff

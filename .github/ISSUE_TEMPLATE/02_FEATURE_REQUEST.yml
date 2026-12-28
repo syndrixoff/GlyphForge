@@ -1,0 +1,32 @@
+name: Feature Request
+description: Suggest a new drawing tool, FontLab/Glyphs parity feature, or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow Need
+      description: What type-design or font-engineering task are you trying to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should this work in GlyphForge (UI, Actions, Code Mode, or MCP)?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Workspace Area
+      options:
+        - Glyph Studio & Drawing Tools
+        - Variations & Designspace
+        - Kerning & OpenType Layout
+        - Hinting & TrueType Debugger
+        - COLRv1 & Live Filters
+        - File Formats & Round-Tripping
+        - Code Mode & MCP Automation
+        - In-App Docs & Onboarding

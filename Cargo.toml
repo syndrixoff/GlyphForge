@@ -1,0 +1,43 @@
+[package]
+name = "glyphforge"
+version = "0.1.0"
+edition = "2021"
+description = "GlyphForge — Craft type. Shape identity. Pure-Rust type-design studio built on the Min SDK."
+license = "GPL-3.0-only"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:min-host"]
+
+[lib]
+name = "glyphforge"
+path = "src/lib.rs"
+
+[[bin]]
+name = "glyphforge"
+path = "src/bin/glyphforge.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "glyphforge-preview"
+path = "src/bin/preview.rs"
+
+[[bin]]
+name = "glyphforge-e2e"
+path = "src/bin/e2e_gui_audit.rs"
+
+[[bin]]
+name = "glyphforge-bench"
+path = "src/bin/bench_1000.rs"
+
+[[bin]]
+name = "glyphforge-codemode"
+path = "src/bin/codemode_cli.rs"
+
+[dependencies]
+min-engine = { path = "../Min/packages/min-engine", default-features = false }
+min-host = { path = "../Min/engine/embedders/min-host", optional = true }
+
+[profile.dev]
+debug = 0
+opt-level = 1

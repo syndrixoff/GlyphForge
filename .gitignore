@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.ufo/
+*.glyphspackage/
+.DS_Store
+
+# Local archives and scratch
+*.zip
+/out/
+.mcp.json
+/references/
